@@ -34,6 +34,12 @@ This project implements a conversational chatbot that lets users upload one or m
      b) An `InMemoryChatMessageHistory` object stores the messages for each session and is automatically injected into the RAG chain on every invocation.
 6. Building Streamlit App
 
+## Architecture Diagram
+<img width="662" height="745" alt="image" src="https://github.com/user-attachments/assets/65799cf1-c170-49e2-a358-075ae79958a2" />
+
+
+
+
 ## Streamlit Application
 
 **Landing Page**
